@@ -253,3 +253,7 @@ Before you start the server to make NanoHTTPD serve HTTPS connections, when you 
 -----
 
 *Thank you to everyone who has reported bugs and suggested fixes.*
+## Group Materials
+
+- Presentation Slides: https://canva.link/nrlqxg6p892woif
+- Google Drive: https://tinyurl.com/3ryc9n54
