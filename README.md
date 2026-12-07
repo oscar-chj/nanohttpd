@@ -253,3 +253,6 @@ Before you start the server to make NanoHTTPD serve HTTPS connections, when you 
 -----
 
 *Thank you to everyone who has reported bugs and suggested fixes.*
+
+## Add group name
+Group Name: SSW4351 GROUP 2 - SHEEPWARE
